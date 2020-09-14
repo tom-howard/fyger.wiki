@@ -7,9 +7,9 @@ Over the course of three 3-hour lab sessions, you will be working in your tutor 
 ## The Lab Sessions
 
 The lab sessions are scheduled as follows:
-1. Monday 5th October 2020 (Autumn Semester Week 2) 1-4pm ([Session 1 Blackboard Collaborate Link](LINK))
-1. Monday 12th October 2020 (Autumn Semester Week 3) 1-4pm ([Session 2 Blackboard Collaborate Link](LINK))
-1. Monday 19th October 2020 (Autumn Semester Week 4) 1-4pm ([Session 3 Blackboard Collaborate Link](LINK))
+1. Monday 5th October 2020 (Autumn Semester Week 2) 1-4pm ([Session 1 Blackboard Collaborate Link (TODO)](LINK))
+1. Monday 12th October 2020 (Autumn Semester Week 3) 1-4pm ([Session 2 Blackboard Collaborate Link (TODO)](LINK))
+1. Monday 19th October 2020 (Autumn Semester Week 4) 1-4pm ([Session 3 Blackboard Collaborate Link (TODO)](LINK))
 
 We will kick things off each week in a short Blackboard Collaborate session, starting at 1pm on the dates shown above.  You can access these sessions either via the EEE126[CHECK] course page on Blackboard, or via the links next to each of the session names above.  In these whole-group group sessions we'll give you a brief reminder of the task at hand, and provide any further information that you might need.  After that you'll be able to disperse into your tutor groups to work on your robot and the code that will allow it to succeed in the challenge!  I (Tom Howard) will be available for the duration of each session to provide any support and answer and questions you may have.  So, if you need any help then please ask! 
 
