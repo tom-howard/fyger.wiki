@@ -15,11 +15,11 @@ We will kick things off each week in a short Blackboard Collaborate session, sta
 
 We hope you'll attend the Blackboard Collaborate sessions as a way to touch base with us, and the 3-hour lab slots are there for you to dedicate some time to work on this within your tutor groups whilst having access to myself (and maybe some other academics too) to ask questions and get support.  Ultimately though, you are free to work on this challenge whenever you want to, and you should discuss this within your tutor groups to determine what works best for you _as a team_.
 
-All the instructions for the FYGER challenge are provided in this Wiki (see the [table of contents](link) below) and you should therefore use these pages to guide you throughout.
+All the instructions for the FYGER challenge are provided in this Wiki (see the [table of contents](https://github.com/tom-howard/fyger/wiki/Welcome# Contents) below) and you should therefore use these pages to guide you throughout.
 
 ## Getting Started
 
-We recommend that you do a bit of "Pre-lab" work ahead of the first session in Week 2 to get yourselves set up with Webots and become familiar with the software.  This will allow you to get going on the challenge much quicker within your tutor groups during the lab sessions.  See the [Getting Started](LINK) page for more information.  On the Getting Started page there are also a couple of optional mini-challenges that you can each (individually) have a go at if you want to.  While it isn't essential that you complete these, you may find that having a go at these will help you to become even more familiar with the software, and may even help you in developing a more advanced robot for the final challenge, increasing your chances of winning!
+We recommend that you do a bit of "Pre-lab" work ahead of the first session in Week 2 to get yourselves set up with Webots and become familiar with the software.  This will allow you to get going on the challenge much quicker within your tutor groups during the lab sessions.  See the [Getting Started](https://github.com/tom-howard/fyger/wiki/Getting-Started) page for more information.  On the Getting Started page there are also a couple of optional mini-challenges that you can each (individually) have a go at if you want to.  While it isn't essential that you complete these, you may find that having a go at these will help you to become even more familiar with the software, and may even help you in developing a more advanced robot for the final challenge, increasing your chances of winning!
 
 ## Contents
 
