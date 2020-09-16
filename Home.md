@@ -19,9 +19,10 @@ All the instructions for the FYGER challenge are provided in this Wiki (see the 
 
 ## Getting Started
 
-We recommend that you do a bit of "Pre-lab" work ahead of the first session in Week 2 to get yourselves set up with Webots and become familiar with the software.  This will allow you to get going on the challenge much quicker within your tutor groups during the lab sessions.  See the [Getting Started](https://github.com/tom-howard/fyger/wiki/Getting-Started) page for more information.  On the Getting Started page there are also a couple of optional mini-challenges that you can each (individually) have a go at if you want to.  While it isn't essential that you complete these, you may find that having a go at these will help you to increase your skills as a Roboticist, and may help you in developing a more advanced robot for the final challenge, increasing your chances of winning!
+We recommend that you do a bit of "Pre-lab" work ahead of the first session in Week 2 to get yourselves set up with Webots and become familiar with the software.  This will allow you to get going on the challenge much quicker within your tutor groups during the lab sessions.  See the [Getting Started](https://github.com/tom-howard/fyger/wiki/Getting-Started) page for more information.  After this, there are are also a couple of [optional mini-challenges](https://github.com/tom-howard/fyger/wiki/Mini-Challenges) that you can each (individually) have a go at if you want to.  While it isn't essential that you complete these, you may find that having a go at these will help you to increase your skills as a Roboticist, and may help you in developing a more advanced robot for the final challenge, increasing your chances of winning!
 
-## Contents
+## Contents of this Wiki
 
 * [Welcome (this page)](https://github.com/tom-howard/fyger/wiki#Welcome)
 * [Getting Started](https://github.com/tom-howard/fyger/wiki/Getting-Started)
+* [Some Initial (Optional) Mini-Challenges](https://github.com/tom-howard/fyger/wiki/Mini-Challenges)

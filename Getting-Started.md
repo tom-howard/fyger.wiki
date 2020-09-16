@@ -30,36 +30,4 @@ There are a number of [really good tutorials](https://cyberbotics.com/doc/guide/
 You will have learnt how to create and work with a _Webots Project Directory_ in the Tutorials above, and you should have created your own called `my_first_simulation`.  We have put together our own `fyger` project directory for you to work with during these lab sessions, which contains a number of worlds, robots and code samples for you to work with as you develop your robot.  We will refer to the various resources within this directory throughout this wiki, so it's important that you make sure that you can access this.  Follow the steps below to download and start working with the `fyger` project directory:
 1.  TODO...
 
-## Some Initial (Optional) Mini-Challenges
-
-### Moving in a Square
-
-In this first mini-challenge, the aim is to develop a controller that makes a robot **accurately** follow a 2x2m square path.
-
-Within the _`fyger` project directory_ there is a world file called `TODO`.  From within Webots, open this world file by selecting the `File > Open World...` menu option, then navigate to the `worlds` folder within the _`fyger` project directory_ to locate the `XXX.wbt` file.
-
-[SCREENSHOT OF THE WEBOTS WORLD]
-
-The robot in this world uses a basic controller called `XXX.py`.  Right click on the robot and select `Edit Controller` to open the python script in the Webots Text Editor.  This controller uses an _open-loop_ method to control the path of the robot: for both moving in a straight line and turning on the spot it sets a motor speed, and then waits until enough time has passed for the robot to have moved the required amount before setting the next motor velocity command. 
-
-_Can you implement closed-loop control to control the position of the robot more accurately based on a measurement of actual wheel motion?_ 
-  
-Hint: The robot has **wheel encoders** on each of it's wheels, which provide a measurement of how much the each wheel has rotated.  Using these encoder signals, and the following information about some key geometries of the robot, you could calculate the distance it has travelled:
-* The diameter of the wheels is XXXmm.
-* The distance between the two wheels is XXXmm.
-   
-The basic controller does not make use of the Robot's wheel encoders (which are referred to as [PositionSensors](https://cyberbotics.com/doc/reference/positionsensor) in Webots), but you could enable them using the following Python code (shown here for the right wheel encoder only):
-```python
-rightWheelEncoder = robot.getPositionSensor('right wheel encoder')
-rightWheelEncoder.enable(16) # Refreshes the sensor every 16ms.
-```
-
-Then, in the main control loop, the data from the wheel encoders can be accessed with the `getValue()` method.
-```python
-rightWheelEncoder.getValue()
-```
-
-Use this information to help you develop a new robot controller to make the robot follow the square motion path more accurately.
-
-
-### Colour Detection
+You should now have access to the Webots software, and have become familiar with how to use it from working through some of the online tutorials.  You should also now have the FYGER project directory downloaded too, so you're ready to move on to the [next steps(TODO)]().
