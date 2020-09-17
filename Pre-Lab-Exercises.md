@@ -1,6 +1,14 @@
-# Some Initial Exercises
+## Contents
+1. <a href="#ex1">Exercise 1: Moving in a Square</a>
+	1. <a href="#ex1_cntrl">The Robot Controller</a>
+	1. <a href="#ex1_task">The Task</a>
+1. <a href="#ex2">Exercise 2: Colour Detection</a>
+	1. <a href="#ex2_cntrl">The Robot Controller</a>
+	1. <a href="#ex2_task">The Task</a>
 
-As discussed on the [Welcome Page(TODO)](), if you want to get ahead of the game, and have a go at some robot programming on your own before the FYGER lab sessions, then we have put together a couple of mini-challenges here to get you started.
+In this section we have put together a couple of "Pre-lab Exercises" for you to have a go at and which will help you to familiarise yourselves with Webots, how to work with it, and how to program some key robot behaviours.  You won't be assessed on these, but - having completed them - you will be much better equipped to tackle the obstacle avoidance challenge.  You can work on these individually, or get together in your tutor groups and work on them as a team to start to get to know one-another and get ahead of the game!
+
+<a name="ex1" />
 
 ## Exercise 1: Moving in a Square
 
@@ -9,6 +17,8 @@ In this first exercise, the aim is to develop a controller that makes a robot **
 Within the _fyger project directory_ there is a world file called `moving_in_a_square`.  From within Webots, open this world file by selecting the `File > Open World...` menu option, then navigate to the `worlds` folder within the _`fyger` project directory_ to locate the `moving_in_a_square.wbt` file.
 
 ![the moving in a square Webots arena](figures/move-square_arena.png)
+
+<a name="ex1_cntrl" />
 
 ### The Robot Controller
 
@@ -26,6 +36,8 @@ We can calculate how long each movement should take using some key information a
 ![key robot geometries for equation of motion calculations](figures/robot_geometries.png)
 
 _Have a look at the `square_path.py` script to find out exactly how this particular controller achieves this._
+
+<a name="ex1_task" />
 
 ### The Task
 
@@ -46,6 +58,8 @@ rightWheelEncoder.getValue()
 
 Use this information to help you develop a new robot controller to make the robot follow the square motion path more accurately.
 
+<a name="ex2" />
+
 ## Exercise 2: Colour Detection
 
 In this next exercise, the aim is to improve the colour detection capabilities of a robot equipped with a camera, and use data from this camera to make decisions about where the robot should move within the arena.
@@ -55,6 +69,8 @@ Within the _fyger project directory_ there is a world file called `colour_detect
 ![the colour detection Webots arena](figures/colour-detection_arena.png)
 
 Here, the robot is located in the centre of a small square arena with a different coloured zone in each of the four corners.  The robot is similar to the one in the previous exercise, but - this time - also has a camera attached to the top, so that it can "see" what's in front of it.
+
+<a name="ex2_cntrl" />
 
 ### The Robot Controller
 
@@ -98,6 +114,8 @@ For a given pixel, the red green and blue values will range from 0-1 based on th
 
 _Have a look at the `colour_detection.py` script to find out exactly how this particular controller is performing colour detection._
 
+<a name="ex2_task" />
+
 ### The Task
 
 There are a couple of problems with the existing controller:
@@ -112,3 +130,8 @@ If you have done this, then the next step is to try to control the motion of the
 3. From this point, the robot should then turn to face the next corner by using camera images to search for the correct corresponding colour.
 4. Once found, the robot should then move towards that corner and - once again - stop within the square floor marking.
 5. The overall aim is to make the robot move between each corner of the arena clockwise; so following the sequence Red > Blue > Purple > Green... 
+
+<p align="center">
+  <a href="https://github.com/tom-howard/fyger/wiki/Getting-Started">&#8592; Getting Started</a> |
+  <a href="">[] &#8594;</a>
+</p>
