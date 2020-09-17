@@ -133,5 +133,5 @@ If you have done this, then the next step is to try to control the motion of the
 
 <p align="center">
   <a href="https://github.com/tom-howard/fyger/wiki/Getting-Started">&#8592; Getting Started</a> |
-  <a href="">[] &#8594;</a>
+  <a href="https://github.com/tom-howard/fyger/wiki/The-FYGER-Challenge">The FYGER Challenge &#8594;</a>
 </p>
