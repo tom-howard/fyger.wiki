@@ -54,6 +54,7 @@ compass.enable(timestep)
 
 # access the compass data:
 values = compass.getValues()
+```
 
 ## Modifying the Template Robots
 
