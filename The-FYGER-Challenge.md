@@ -6,25 +6,29 @@
 
 And now for the labs themselves...
 
-Over the course of the [three FYGER lab sessions](https://github.com/tom-howard/fyger/wiki#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later (TODO)]().  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC [TBC] and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
+Over the course of the [three FYGER lab sessions](https://github.com/tom-howard/fyger/wiki#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later (TODO)]().  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
 
 <a name="overview" />
 
 ## The Challenge (an Overview)
 
-The challenge is to develop and program a robot to race down a 1x10m [TBC] track and be the quickest to cross the finish line.  The arena, however, is scattered with obstacles, and so you will need to program your robot with robust obstacle avoidance capabilities so as to navigate around the obstacles and over the finish line successfully.  
+The challenge is to develop and program a robot to race down a 1x8m track and be the quickest to cross the finish line.  The arena, however, is scattered with obstacles, and so you will need to program your robot with robust obstacle avoidance capabilities so as to navigate around the obstacles and over the finish line successfully.  
 
-The actual configuration of the final arena will not be revealed until after you have submitted your robot and controller at the end of lab session 3.  So that you know roughly what to expect, your robot will be faced with an arena something along the lines of that illustrated in the figure below, but please note that this is just to illustrate the nature of the task and the final track _will_ be different to this, so you will need to develop a robust navigation behavior so that your robot can succeed in an unknown environment!
+The actual configuration of the final arena will not be revealed until after you have submitted your robot and controller at the end of lab session 3.  So that you know roughly what to expect, your robot will be faced with an arena something along the lines of that illustrated in the figure below, but please note that this is just to illustrate the nature of the task and the final track _will_ be different to this, so you will need to develop a robust navigation behavior to ensure that your robot can succeed in an unknown environment!
 
-[FIGURE OF EXAMPLE ARENA]
+![Example webots arena](figures/example_arena_1.png)
 
-The example arena shown above is actually provided to you in the webots project directory that you should have already downloaded, so that you have something to practice with.  See [here (TODO)]() for further details. 
+The example arena shown above is actually provided to you in the webots project directory that you should have already downloaded, so that you have something to practice with.  See [here (CHECK THIS WORKS)](Extra-Resources) for further details. 
 
 <a name="rules" />
 
 #### The Rules
-* Your robot must complete the challenge in 2 minutes or less.
+* Your robot must complete the challenge in **2 minutes or less**.
 * Your robot cannot touch any obstacles or the corridor walls along the way (penalty points will be incurred if it does)
+* The **size** of your robot must not exceed 200mm in any direction 
+* You can't set a maximum wheel velocity greater than 10rad/s
+
+There are also some additional rules relating to how you develop your robot.  Be sure to review these [here(TODO)]() before you launch onto your development work.
 
 <a name="scoring" />
 
@@ -37,7 +41,7 @@ There are 30 points available in total for this challenge:
 | Progress along the track | 0-10 | Your robots progress will be measured using the distance markers printed on the arena floor at 10% increments.  Points will be awarded at these increments only (i.e. no fractional points), and the whole of your robot must have crossed the progress marker in order to be awarded the associated percentage of the total available points. |
 | Finish time (2 minutes maximum) | 0-5 | Points will be awarded on a linear scale ranging from 0 points for 2 minutes or longer to maximum points for a finish time of 20 seconds or less [TBC] (fractional points available). |
 | An incident free run | 5 (or less) | If your robot completes the challenge (or the two minutes elapses) without it making contact with any of the arena walls or obstacles then you will be awarded the maximum points here.  Points will be deducted for each wall/obstacle touch to a minimum of 0 (i.e. the minimum you can get here is 0, no negative points). |
-| Stopping in the correct zone | 5 | If your robot passes the finish line and stops in the stop zone that is the same colour as your robots body (red, green or blue) then you will be awarded the full points here.  If not, then you get 0 for this one. |
+| Parking | 5 | If your robot passes the finish line and "parks" in the stop zone that is the same colour as it's body (red, green or blue) then you will be awarded the full points here.  If not, then you get 0 for this one. |
 | **Total** | **30** |  |
 
 <a name="planning" />
