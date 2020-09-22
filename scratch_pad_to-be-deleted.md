@@ -23,3 +23,15 @@
 | An incident free run | 5 (or less) | If your robot completes the challenge (or the two minutes elapses) without it making contact with any of the arena walls or obstacles then you will be awarded the maximum points here.  Points will be deducted for each wall/obstacle touch to a minimum of 0 (i.e. the minimum you can get here is 0, no negative points). |
 | Stopping in the correct zone | 5 | If your robot passes the finish line and stops in the stop zone that is the same colour as your robots body (red, green or blue) then you will be awarded the full points here.  If not, then you get 0 for this one. |
 | **Total** | **30** |  |
+
+1. Click on the `Code` tab above, or click [here](https://github.com/tom-howard/fyger) to view the code repo.
+1. Click on the green Code button to open a dropdown menu.  Select the "Download ZIP" option.
+1. This will download a `fyger-master.zip` archive to your computer.  Once downloaded, extract this (on windows - for instance - right click on the .zip file and select "Extract All...") to a location of your choosing.
+1. Create a _new folder_ on your computer in a location where you would like to store and work with the Fyger Project Directory.  Name this folder "fyger."
+1. Navigate through the fyger-master zip archive that you have just downloaded ansd extracted until you arrive at a directory containing "controllers," "protos" and "worlds"  folders (as well as a couple of other files).  Copy the "controllers," "protos" and "worlds" folders into the "fyger" folder that you have just created.  Your `\fyger\` folder should now have the following contents (in the location of your choosing):
+
+        [a_location_of_your_choosing]\fyger\controllers\...
+        [a_location_of_your_choosing]\fyger\protos\...
+        [a_location_of_your_choosing]\fyger\worlds\...
+
+These folders contain all the extra resources that we have put together to help you throughout these sessions.  
