@@ -2,6 +2,7 @@
 1. <a href="#installing">Installing Webots</a>
 1. <a href="#first_sims">Creating Your First Simulations</a>
 1. <a href="#proj_dir">Downloading the FYGER project directory</a>
+1. <a href="#next">Next Steps</a>
 
 As mentioned on [The Welcome Page](https://github.com/tom-howard/fyger/wiki), we recommend that you follow the steps here before the first lab session in Week 2, if you can.  While you will be working on the FYGER challenge in your tutor groups, we recommend that you complete the steps on this page **individually** to ensure that you each have access to the Webots software, and have a common understanding of how to work with it.
 
@@ -15,6 +16,8 @@ Webots is free and open-source software and there are versions available for Win
 
 If you're good to go, then you can follow the steps on the Webots website to [download](https://cyberbotics.com/#download) and [install](https://cyberbotics.com/doc/guide/installing-webots) the software on your machine.
 
+You will also need to have Python installed on your machine too.  The Webots website also provides guidance on how to do this, so follow the steps [here](https://www.cyberbotics.com/doc/guide/using-python#installation) to get the correct version of python installed and working with webots.  We would recommend that you install Python 3.7. 
+
 <a name="first_sims" />
 
 ## Creating Your First Simulations
@@ -27,10 +30,24 @@ There are a number of [really good tutorials](https://cyberbotics.com/doc/guide/
 
 ## Downloading the FYGER project directory
 
-You will have learnt how to create and work with a _Webots Project Directory_ in the Tutorials above, and you should have created your own called `my_first_simulation`.  We have put together our own _"fyger project directory"_ for you to work with during these lab sessions, which contains a number of worlds, robots and code samples for you to work with as you develop your robot.  We will refer to the various resources within this directory throughout this wiki, so it's important that you make sure that you can access this.  Follow the steps below to download and start working with the _fyger project directory_:
-1.  TODO...
+You will have learnt how to create and work with a _Webots Project Directory_ in the Tutorials above, and you should have created your own called `my_first_simulation`.  We have put together our own _"Fyger Project Directory"_ for these lab sessions, which contains a number of worlds, robots and code samples for you to work with as you develop your robot.  We will refer to the various resources within this directory throughout this wiki, so it's important that you make sure that you can access this.  The Fyger Project Directory will be referred to throughout this wiki as `\fyger\`.  Follow the steps below to download and start working with it:
+1. Click on the `Code` tab above, or click [here](https://github.com/tom-howard/fyger) to view the code repo.
+1. Click on the green Code button to open a dropdown menu.  Select the "Download ZIP" option.
+1. This will download a `fyger-master.zip` archive to your computer.  Once downloaded, extract this (on windows - for instance - right click on the .zip file and select "Extract All...") to a location of your choosing.
+1. Create a _new folder_ on your computer in a location where you would like to store and work with the Fyger Project Directory.  Name this folder "fyger."
+1. Navigate through the fyger-master zip archive that you have just downloaded ansd extracted until you arrive at a directory containing "controllers," "protos" and "worlds"  folders (as well as a couple of other files).  Copy the "controllers," "protos" and "worlds" folders into the "fyger" folder that you have just created.  Your `\fyger\` folder should now have the following contents (in the location of your choosing):
 
-You should now have access to the Webots software, and have become familiar with how to use it from working through some of the on-line tutorials.  You should also now have the FYGER project directory downloaded too, so you're ready to move on to the next steps.
+        [a_location_of_your_choosing]\fyger\controllers\...
+        [a_location_of_your_choosing]\fyger\protos\...
+        [a_location_of_your_choosing]\fyger\worlds\...
+
+These folders contain all the extra resources that we have put together to help you throughout these sessions.  
+
+<a name="next" />
+
+## Next Steps
+
+You should now have access to the Webots software, and have become familiar with how to use it from working through some of the on-line tutorials.  You should also now have the Fyger Project Directory downloaded too, so you're ready to move on to the next steps.
 
 <p align="center">
   <a href="https://github.com/tom-howard/fyger/wiki#Welcome">&#8592; Welcome</a> |

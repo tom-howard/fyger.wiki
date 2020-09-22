@@ -7,13 +7,17 @@ Over the course of three 3-hour lab sessions you will be working in your tutor g
 ## The Lab Sessions
 
 The lab sessions are scheduled as follows:
-1. Monday 5th October 2020 (Autumn Semester Week 2) 1-4pm ([Session 1 Blackboard Collaborate Link (TODO)](link))
-1. Monday 12th October 2020 (Autumn Semester Week 3) 1-4pm ([Session 2 Blackboard Collaborate Link (TODO)](link))
-1. Monday 19th October 2020 (Autumn Semester Week 4) 1-4pm ([Session 3 Blackboard Collaborate Link (TODO)](link))
+1. Monday 5th October 2020 (Autumn Semester Week 2) 1-4pm ([Session 1 Blackboard Collaborate Link (TODO)](link))*
+1. Monday 12th October 2020 (Autumn Semester Week 3) 1-4pm ([Session 2 Blackboard Collaborate Link (TODO)](link))*
+1. Monday 19th October 2020 (Autumn Semester Week 4) 1-4pm ([Session 3 Blackboard Collaborate Link (TODO)](link))*
+
+***Note:** _In order to access the above links you will need to sign into Blackboard using your sheffield.ac.uk account credentials._
 
 We will kick things off each week in a short Blackboard Collaborate session, starting at 1pm on the dates shown above.  You can access these sessions either via the EEE126 course page on Blackboard, or via the links next to each of the session names above.  In these whole-group sessions we'll give you a brief reminder of the task at hand and provide any further information that you might need.  After that you'll be able to disperse into your tutor groups to work on your robot and the code that will allow it to succeed in the challenge!  I (Tom Howard) will be available for the duration of each session to provide any support and answer any questions you may have, so if you need any help then please ask! 
 
 We hope you'll attend the Blackboard Collaborate sessions as a way to touch base with us, and the 3-hour lab slots are there for you to dedicate some time to work on this within your tutor groups whilst having access to myself (and maybe some other academics too) to ask questions and get support.  Ultimately though, you are free to work on this challenge whenever you want to, and you should discuss this within your tutor groups to determine what works best for you _as a team_.
+
+[A NOTE ABOUT USING THE PADLET ON BLACKBOARD TO HIGHLIGHT ANYTHING THAT YOU'D LIKE US TO COVER DURING THE LAB SESSIONS]
 
 All the instructions for the FYGER challenge are provided in this Wiki (see the table of contents in the sidebar to the right) and you should therefore use these pages to guide you throughout.
 
