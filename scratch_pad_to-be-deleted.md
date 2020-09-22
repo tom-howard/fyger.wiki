@@ -1,6 +1,6 @@
 `code snippet`
 
-> block quote
+> **Note:** _We will make sure that your robot is facing forwards (i.e. towards the finish line) before starting the competition._
 
 
 
