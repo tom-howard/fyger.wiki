@@ -128,7 +128,7 @@ Also have a look at some tips that we have provided [here](Some-Webots-Tips) to 
 
 All the robot templates that have been presented above have _"idler wheels"_ or _"castors"_ in addition to the motorised wheels that make them move.  These idlers are to stop the robot from falling over.  In the real world these would be freely rotating components like wheels or ball bearings, but (for the purposes of simplifying the simulations) they have been modeled here as rigid bodies which don't actually spin or rotate.  Instead, we have constructed these elements as `Solid` nodes within the robot, and set a `contactMaterial` property for these nodes so that they can slide freely without restricting the robots motion.  We have simply called this contact material `"slider"` (clearly not a real engineering material), and there is a corresponding `contactProperties` parameter in the `WorldInfo` node that allows us to configure the frictional behavior between this and the `default` material used by everything else in the simulated world (more on this on [the next page](Example-World-Files)).  If you're designing your own robot and need it to have any sliding contacts then you should apply the same material property to any Solid nodes within _your_ robot that you want to slide.
 
-Finally, when designing your robot remember to consider the [Competition Rules](The-FYGER_Challenge#overview) so as to ensure that you are not disqualified! 
+Finally, when designing your robot remember to consider the [Competition Rules](The-FYGER-Challenge#overview) so as to ensure that you are not disqualified! 
 
 <p align="center">
   <a href="https://github.com/tom-howard/fyger/wiki/The-FYGER-Challenge">&#8592; The FYGER Challenge (The Labs)</a> |
