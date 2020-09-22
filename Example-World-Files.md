@@ -37,7 +37,7 @@ If you want to create some more challenging obstacle courses yourselves then you
 * All the obstacles that are present in the arena are bundled together in the Scene Tree in a `Group` node called `OBSTACLES`.  The individual objects are inserted as `children` of the `OBSTACLES Group`. You can highlight any of the individual objects (either by clicking on them in the Scene Tree or in the actual world) and press `Del` (Delete) on your keyboard to remove them.
 * To add additional objects:
     * Left click on the `children` field of the `OBSTACLES Group` node
-	* Then, click on the "Add an new object" button in the top toolbar ![the Webots Add button](figures/wb_add.png) (or press the `CTRL+SHIFT+A` keyboard shortcut)
+	* Then, click on the "Add an new object" button in the top toolbar ![the Webots Add button](figures/wb_add.PNG) (or press the `CTRL+SHIFT+A` keyboard shortcut)
 	* The "Add a node" window should appear.  
 	* All of the objects that will be used in the final challenge arena are available as PROTOs for you to insert into the world as you please: expand the "PROTO nodes (Current Project)" item and you should see a list of pre-made items (PROTOs) that can be inserted into the world.  You may find the "cube," "cylinder" and "wall" items useful.  Highlight any of these and click the "Add" button at the bottom of the "Add a node" window.
 	* The selected item will be inserted into the world (as a child of the `OBSTACLES` group).  You can then change the position, orientation, size and colour of the item by modifying its relevant fields in the Scene Tree.
@@ -46,7 +46,7 @@ If you want to create some more challenging obstacle courses yourselves then you
 
 #### Configuring Friction (or lack thereof!)
 
-You are of course welcome to create any type of world that you want to, but just bear in mind that you _may_ need to configure the `contactProperties` of the world if your robot uses sliding contacts, as **all** of the template robots do (as we discussed [here(CHECK)](Creating-a-Robot#considerations)).
+You are of course welcome to create any type of world that you want to, but just bear in mind that you _may_ need to configure the `contactProperties` of the world if your robot uses sliding contacts, as **all** of the template robots do (as we discussed [here](Creating-a-Robot#considerations)).
 
 This will already be done for any of the worlds provided in the `\fyger\worlds\` folder, so if you create any of your own based on these (i.e. by doing a save-as as suggested [above](#env_mods)) then you won't need to worry about this.  If you create any new worlds though, you shoudl set the contact properteis as follows:
 1. Expand the `WorldInfo` node in the Scene Tree.
