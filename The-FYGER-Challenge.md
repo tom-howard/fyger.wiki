@@ -6,7 +6,7 @@
 
 And now for the labs themselves...
 
-Over the course of the [three FYGER lab sessions](https://github.com/tom-howard/fyger/wiki#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later (CHECK)](Submission-Guidelines).  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
+Over the course of the [three FYGER lab sessions](https://github.com/tom-howard/fyger/wiki#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later](Submission-Guidelines).  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
 
 <a name="overview" />
 
@@ -38,7 +38,7 @@ There are 30 points available in total for this challenge:
 
 | Criteria | Points | Notes |
 | :--- | :---: | :--- |
-| An "out-of-the-box" submission | 0-5 | For submitting your robot and controller files according to the [submission guidelines(CHECK)](Submission-Guidelines). |
+| An "out-of-the-box" submission | 0-5 | For submitting your robot and controller files according to the [submission guidelines](Submission-Guidelines). |
 | Progress along the track | 0-10 | Your robots progress will be measured using the distance markers printed on the arena floor at 10% increments.  Points will be awarded at these increments only (i.e. no fractional points), and the **whole** of your robot must have crossed the progress marker in order to be awarded the associated percentage of the total available points. |
 | Finish time (2 minutes maximum) | 0-5 | Points will be awarded on a linear scale ranging from 0 points for 2 minutes or longer, to maximum points for a finish time of 30 seconds or less (fractional points available). |
 | An incident free run | 5 (or less) | If your robot completes the challenge (or the two minutes elapses) without it making contact with any of the arena walls or obstacles then you will be awarded the maximum points here.  Points will be deducted for each wall/obstacle touch to a minimum of 0 (i.e. the minimum you can get here is 0, no negative points).  **Your robot must at least cross the start line to be eligible for these points!** |
