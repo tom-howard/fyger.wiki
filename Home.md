@@ -11,7 +11,7 @@ The lab sessions are scheduled as follows:
 1. Monday 12th October 2020 (Autumn Semester Week 3) 1-4pm ([Session 2 Blackboard Collaborate Link (TODO)](link))*
 1. Monday 19th October 2020 (Autumn Semester Week 4) 1-4pm ([Session 3 Blackboard Collaborate Link (TODO)](link))*
 
-***Note:** _In order to access the above links you will need to sign into Blackboard using your sheffield.ac.uk account credentials._
+> ***Note:** _In order to access the above links you will need to sign into Blackboard using your sheffield.ac.uk account credentials._
 
 We will kick things off each week in a short Blackboard Collaborate session, starting at 1pm on the dates shown above.  You can access these sessions either via the EEE126 course page on Blackboard, or via the links next to each of the session names above.  In these whole-group sessions we'll give you a brief reminder of the task at hand and provide any further information that you might need.  After that you'll be able to disperse into your tutor groups to work on your robot and the code that will allow it to succeed in the challenge!  I (Tom Howard) will be available for the duration of each session to provide any support and answer any questions you may have, so if you need any help then please ask! 
 
