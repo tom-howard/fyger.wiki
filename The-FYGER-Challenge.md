@@ -6,7 +6,7 @@
 
 And now for the labs themselves...
 
-Over the course of the [three FYGER lab sessions](#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later](Submission-Guidelines).  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
+Over the course of the [three FYGER lab sessions](Home#The-Lab-Sessions) you will work together **in your tutor groups** to develop a robot to compete in an _obstacle avoidance challenge_ using Webots.  The challenge is introduced in more detail below.  At the end of the third lab session you will submit a robot (as a `.proto` file) and some python code to control it (as a `.py` file), more on this [later](Submission-Guidelines).  We (or, more specifically, me - Tom Howard - aka "the Judge") will then run the competition remotely on a Diamond Computer Room 3 PC and rank each of your group submissions based the time taken to cross the finish line!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your robot completing the challenge.
 
 <a name="overview" />
 
