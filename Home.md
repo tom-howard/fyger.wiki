@@ -4,7 +4,7 @@ Hello EEE Students and welcome to the _First Year Great Egg Race_, more commonly
 
 Over the course of three 3-hour lab sessions you will be working in your tutor groups to develop a robot to compete in an _obstacle avoidance challenge_ using the robotics simulator [Webots](https://cyberbotics.com/).  At the end of the third session you will submit a robot and some python code to control it, and these will be entered into a competition where you will each compete, in your tutor groups, against one another to complete the challenge in the fastest time!  We will publish the results as a league table on Blackboard and will also provide you each with a video of your groups robot completing the challenge afterwards.  There _may_ even be a small prize for the winning team!
 
-#### Learning Outcomes
+## Learning Outcomes
 
 **Teamwork:** Demonstrate team working skills by successfully developing a robotic system in simulation.  
 **Design:** Use basic engineering design principles by specifying criteria, testing, evaluating and updating designs.  
