@@ -1,5 +1,5 @@
 **Contents**
-1. [Welcome](Home#Welcome)
+1. [Welcome](Home)
 2. [Getting Started](Getting-Started)
 3. [Pre-Lab Exercises](Pre-Lab-Exercises)
 4. [The FYGER Challenge (The Labs)](The-FYGER-Challenge)
