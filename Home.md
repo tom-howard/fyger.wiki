@@ -23,7 +23,7 @@ Over the course of three 3-hour lab sessions you will be working in your tutor g
 The aim of this activity is to:  
 * Work in your tutor groups to design a robot capable of navigating a simulated environment autonomously
 
-At the end of these lab sessions your should be able to:  
+At the end of these lab sessions you should be able to:  
 * Demonstrate team working skills having successfully developed an obstacle avoidance robot
 * Use basic engineering design principles by specifying criteria, testing, evaluating and updating designs
 * Developing Python code to control the robot
