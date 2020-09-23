@@ -24,9 +24,9 @@ The aim of this activity is to:
 * Work in your tutor groups to design a robot capable of navigating a simulated environment autonomously
 
 At the end of these lab sessions you should be able to:  
-* Demonstrate team working skills having successfully developed an obstacle avoidance robot
+* Demonstrate team working skills having successfully developed an obstacle avoidance robot within your tutor groups
 * Use basic engineering design principles by specifying criteria, testing, evaluating and updating designs
-* Developing Python code to control the robot
+* Developing Python code to control a robot
 * Test out your robot designs, analyse results and modify accordingly
 * Share technical information with other team members
 
