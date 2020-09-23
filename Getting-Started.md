@@ -36,7 +36,7 @@ You will have learnt how to create and work with a _Webots Project Directory_ in
 1. Click on the green Code button ![github code download button](figures/gh_code_button.PNG) to open a dropdown menu.  Select the "Download ZIP" option.
 1. This will download a `fyger-master.zip` archive to your computer.  Once downloaded, extract this (on windows - for instance - right click on the .zip file and select "Extract All...") to a location of your choosing.
 1. Create a _new folder_ on your computer in a location where you would like to store and work with the Fyger Project Directory.  Name this folder "fyger."
-1. Navigate through the fyger-master zip archive that you have just downloaded ansd extracted until you arrive at a directory containing "controllers," "protos" and "worlds"  folders (as well as a couple of other files).  Copy the "controllers," "protos" and "worlds" folders into the "fyger" folder that you have just created.  Your `\fyger\` folder should now have the following contents (in the location of your choosing):
+1. Navigate through the fyger-master zip archive that you have just extracted until you arrive at a directory containing "controllers," "protos" and "worlds"  folders (as well as a couple of other files).  Copy the "controllers," "protos" and "worlds" folders into the "fyger" folder that you have just created.  Your `\fyger\` folder should now have the following contents (in the location of your choosing):
 
         [a_location_of_your_choosing]\fyger\controllers\...
         [a_location_of_your_choosing]\fyger\protos\...
