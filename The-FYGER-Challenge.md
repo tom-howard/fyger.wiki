@@ -18,7 +18,7 @@ The actual configuration of the final arena will not be revealed until after you
 
 ![Example webots arena 1](figures/example_arena_1.png)
 
-The example arena shown above is actually provided to you in the `\fyger\worlds\` folder that you should have already downloaded, to give you something to practice with.  See [here](Extra-Resources) for further details. 
+The example arena shown above is actually provided to you in the `\fyger\worlds\` folder that you should have already downloaded, to give you something to practice with.  See [here](Example-World-Files) for further details. 
 
 <a name="rules" />
 
