@@ -23,7 +23,7 @@ In order to start practicing with your robot, you should place it in the arena b
 
 ## More Example Arenas...
 
-We _may_ release further example arenas for you to experiment with if required.  If there is anything specific that you would like to see then please let us know on the [feedback padlet(TODO)]()*.  Alternatively, you could also [modify any of the existing worlds](#env_mods) that have been provided in the `\fyger\worlds\` folder (just remember to make a copy of the originals before modifying them, or do a "save-as").
+We _may_ release further example arenas for you to experiment with if required.  If there is anything specific that you would like to see then please let us know on the [feedback Padlet](https://padlet.com/thoward45/l2gw74t9ppvywm9i).  Alternatively, you could also [modify any of the existing worlds](#env_mods) that have been provided in the `\fyger\worlds\` folder (just remember to make a copy of the originals before modifying them, or do a "save-as").
 
 <a name="env_mods" />
 
@@ -48,7 +48,7 @@ If you want to create some more challenging obstacle courses yourselves then you
 
 You are of course welcome to create any type of world that you want to, but just bear in mind that you _may_ need to configure the `contactProperties` of the world if your robot uses sliding contacts, as **all** of the template robots do (as we discussed [here](Creating-a-Robot#considerations)).
 
-This will already be done for any of the worlds provided in the `\fyger\worlds\` folder, so if you create any of your own based on these (i.e. by doing a save-as as suggested [above](#env_mods)) then you won't need to worry about this.  If you create any new worlds though, you shoudl set the contact properteis as follows:
+This will already be done for any of the worlds provided in the `\fyger\worlds\` folder, so if you create any of your own based on these (i.e. by doing a save-as as suggested [above](#env_mods)) then you won't need to worry about this.  If you create any new worlds though, you should set the contact properties as follows:
 1. Expand the `WorldInfo` node in the Scene Tree.
 1. Highlight the `contactProperties` field and click the "Add an new object" button (or press `CTRL+SHIFT+A`).
 1. In the "Add a node" window select `ContactProperties` from the "Base nodes" item and click "Add".
@@ -59,13 +59,13 @@ This will already be done for any of the worlds provided in the `\fyger\worlds\`
 
 ## Wrapping up
 
-You should now have all the tools that you need to develop your robot and controller, and a good understanding of how to work with Webots to complete this work successfully!  It's now up to you **in your tutor** groups to get to work over the [three lab sessions(TODO)]() and develop the best robot that you can!  We would also encourage you to get together in your groups outside of these scheduled lab times to chat and work on this together.
+You should now have all the tools that you need to develop your robot and controller, and a good understanding of how to work with Webots to complete this work successfully!  It's now up to you **in your tutor** groups to get to work over the three lab sessions and develop the best robot that you can!  We would also encourage you to get together in your groups outside of these scheduled lab times to chat and work on this together.
 
-If you need help, or if there is anything that isn't clear, then please join us for the [Blackboard Collaborate sessions(TODO)]()* each week to ask questions and get support.  Once again, if there is anything that you would like us to cover in more detail during these sessions then let us know in advance by adding a note to the [feedback padlet(TODO)]()*. 
+If you need help, or if there is anything that isn't clear, then please join us for the [Blackboard Collaborate sessions](https://vle.shef.ac.uk/webapps/collab-ultra/tool/collabultra?course_id=_90606_1)* each week to ask questions and get support.  Once again, if there is anything that you would like us to cover in more detail during these sessions then let us know in advance by adding a note to the [feedback Padlet](https://padlet.com/thoward45/l2gw74t9ppvywm9i). 
+
+*You will need to sign in using your university account credentials.
 
 The next page provides some guidance on what you need to submit by the end of week 3 and how to do it properly.
-
-* You will need to sign in using your university account credentials.
 
 <p align="center">
   <a href="https://github.com/tom-howard/fyger/wiki/Creating-a-Robot">&#8592; Creating a Robot</a> |
