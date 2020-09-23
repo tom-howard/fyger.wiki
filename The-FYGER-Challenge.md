@@ -1,8 +1,10 @@
 ## Contents
 1. <a href="#overview">The Challenge (an Overview)</a>
+    1. <a href="#rules">The Rules</a>
+    1. <a href="#scoring">Scoring</a>
+    1. <a href="#design">Design Considerations</a>
 1. <a href="#planning">Planning and Working as a Team</a>
-	1. <a href="#rules">The Rules</a>
-	1. <a href="#scoring">Scoring</a>
+    1. <a href="#test_plan">Designing a Test Plan</a>
 
 And now for the labs themselves...
 
@@ -63,7 +65,9 @@ These spaces have been set up to help you communicate and work together througho
 
 If you can't see your group space on Blackboard, or have been put with the wrong team then please let the lab leader know as soon as you can! 
 
-**Designing a Test Plan**
+<a name="test_plan" />
+
+#### Designing a Test Plan
 
 When engineers approach a challenge, they first need to look at what the individual sub-tasks are, and decide on a method to complete them. There are several tasks to be performed during this lab, and it is up to you how you distribute them within your team. Ensure that you share the workload fairly, and play to your team's strengths!
 
