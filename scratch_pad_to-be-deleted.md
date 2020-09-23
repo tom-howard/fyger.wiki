@@ -35,3 +35,17 @@
         [a_location_of_your_choosing]\fyger\worlds\...
 
 These folders contain all the extra resources that we have put together to help you throughout these sessions.  
+
+**Teamwork:** Demonstrate team working skills by successfully developing a robotic system in simulation  
+**Design:** Use basic engineering design principles by specifying criteria, testing, evaluating and updating designs  
+**Practical:** Develop a Python program from code samples and additional online resources  
+**Solve:** Experiment with your robot designs and control code in simulated environments
+**Practical:** Test, analyse and modify robot designs in simulated environments  
+**Communicate:** Share technical information between team members.
+
+At the end of these lab sessions your should be able to:  
+* Demonstrate team working skills having successfully developed an obstacle avoidance robot
+* Use basic engineering design principles by specifying criteria, testing, evaluating and updating designs
+* Developing Python code to control the robot
+* Test out your robot designs, analyse results and modify accordingly
+* Share technical information with other team members
