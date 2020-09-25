@@ -33,12 +33,12 @@ There are a number of [really good tutorials](https://cyberbotics.com/doc/guide/
 ## Downloading the FYGER project directory
 
 You will have learnt how to create and work with a _Webots Project Directory_ in the Tutorials above, and you should have created your own called `my_first_simulation`.  We have put together our own _"Fyger Project Directory"_ for these lab sessions, which contains a number of worlds, robots and code samples for you to work with as you develop your robot.  We will refer to the various resources within this directory throughout this wiki, so it's important that you make sure that you can access this.  The Fyger Project Directory will be referred to throughout this wiki as `\fyger\`.  Follow the steps below to download and start working with it:
-1. Click on the `Code` tab above, or click [here](https://github.com/tom-howard/fyger) to view the code repo.  
+1. Click on the `Code` tab above (or click [here](https://github.com/tom-howard/fyger)) to view the code repo.  
 ![the github tabs bar](figures/gh_tabs.png)
-1. Click on the green Code button ![github code download button](figures/gh_code_button.PNG) to open a dropdown menu.  Select the "Download ZIP" option.
-1. This will download a `fyger-master.zip` archive to your computer.  Once downloaded, extract this (on windows - for instance - right click on the .zip file and select "Extract All...") to a location of your choosing.
-1. Create a _new folder_ on your computer in a location where you would like to store and work with the Fyger Project Directory.  Name this folder "fyger."
-1. Navigate through the fyger-master zip archive that you have just extracted until you arrive at a directory containing "controllers," "protos" and "worlds"  folders (as well as a couple of other files).  Copy the "controllers," "protos" and "worlds" folders into the "fyger" folder that you have just created.  Your `\fyger\` folder should now have the following contents (in the location of your choosing):
+1. Click on the ![github code download button](figures/gh_code_button.PNG) button to open a dropdown menu.  Select the "Download ZIP" option.
+1. This will download a `fyger-master.zip` archive to your computer.  Once downloaded, extract this (on Windows - for instance - right click on the `.zip` file and select "Extract All...") to a location of your choosing.
+1. **Create a new folder** on your computer in a location where you would like to store and work with the Fyger Project Directory.  Name this folder "fyger".
+1. Navigate through the fyger-master archive that you have just extracted until you arrive at a directory containing "controllers", "protos" and "worlds"  folders (as well as a couple of other files).  Copy these folders into the "fyger" folder that you have just created.  This is your `\fyger\` directory, and it should now have the following contents (in the location of your choosing):
 
         [a_location_of_your_choosing]\fyger\controllers\...
         [a_location_of_your_choosing]\fyger\protos\...
