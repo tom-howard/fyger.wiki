@@ -4,7 +4,9 @@
 1. <a href="#proj_dir">Downloading the FYGER project directory</a>
 1. <a href="#next">Next Steps</a>
 
-As mentioned on [The Welcome Page](https://github.com/tom-howard/fyger/wiki), we recommend that you follow the steps here before the first lab session in Week 2, if you can.  While you will be working on the FYGER challenge in your tutor groups, we recommend that you complete the steps on this page **individually** to ensure that you each have access to the Webots software, and have a common understanding of how to work with it.
+> **Pre-Lab Work:** _You **must** complete the steps on this page before the first lab session in week 2._
+
+While you will be working on the FYGER challenge in your tutor groups, we recommend that you complete the steps on this page **individually** to ensure that you each have access to the Webots software, and have a common understanding of how to work with it.
 
 <a name="installing" />
 
