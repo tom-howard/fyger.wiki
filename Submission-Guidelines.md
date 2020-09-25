@@ -1,4 +1,4 @@
-This content is not available yet and will be updated during Autumn Semester Week 1.  Check back soon!
+This page will be updated during Semester Week 1.  Check back soon!
 
 
 
