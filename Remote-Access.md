@@ -1,6 +1,6 @@
 Webots is installed on some (but not all) University computers, and these are available for you to access remotely using the [University Remote Desktop Service](https://www.sheffield.ac.uk/it-services/remote/remote-desktop).
 
-> **Note:** _You will need to use your university account credentials to access this service **and** will also have to have multi-factor authentication (MFA) set up on your account.  See [here](https://sites.google.com/sheffield.ac.uk/mfa/setting-up-mfa?pli=1) for more information on MFA._
+> **Note:** _You will need to use your university account credentials to access this service **and** will also need to have multi-factor authentication (MFA) set up on your account.  See [here](https://sites.google.com/sheffield.ac.uk/mfa/setting-up-mfa?pli=1) for more information on MFA._
 
 <a name="remote_sync" />
 
