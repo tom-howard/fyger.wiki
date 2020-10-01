@@ -78,6 +78,6 @@ Each of the sub-tasks should have a way of measuring success – _how do you kno
 The next step is to start developing your robot!...
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/Pre-Lab-Exercises">&#8592; Pre-Lab Exercises</a> |
-  <a href="https://github.com/tom-howard/fyger/wiki/Creating-a-Robot">Creating a Robot &#8594;</a>
+  <a href="Pre-Lab-Exercises">&#8592; Pre-Lab Exercises</a> |
+  <a href="Creating-a-Robot">Creating a Robot &#8594;</a>
 </p>
