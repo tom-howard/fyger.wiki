@@ -132,6 +132,6 @@ If you have done this, then the next step is to try to control the motion of the
 5. The overall aim is to make the robot move between each corner of the arena clockwise; so following the sequence Red > Blue > Purple > Green... 
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/Getting-Started">&#8592; Getting Started</a> |
-  <a href="https://github.com/tom-howard/fyger/wiki/The-FYGER-Challenge">The FYGER Challenge &#8594;</a>
+  <a href="Getting-Started">&#8592; Getting Started</a> |
+  <a href="The-FYGER-Challenge">The FYGER Challenge &#8594;</a>
 </p>
