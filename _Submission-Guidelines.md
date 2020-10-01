@@ -28,5 +28,5 @@ guidelines for submitting the robot and proto to ensure max marks for "out-of-th
 
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/Example-World-Files">&#8592; Example World Files</a>
+  <a href="Example-World-Files">&#8592; Example World Files</a>
 </p>
