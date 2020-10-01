@@ -60,5 +60,5 @@ All the instructions for the FYGER challenge are provided in this Wiki (see the 
 **You need to do some "Pre-lab" work** ahead of the first session in Week 2 to get yourselves set up with Webots and become familiar with the software.  This will allow you to get going on the challenge much quicker within your tutor groups during the lab sessions.  See the [Getting Started](Getting-Started) page for more information.  After this, we have put together a couple of [Pre-Lab Exercises](Pre-Lab-Exercises) for you to have a go at if you want to.  While it isn't essential that you complete these, they will help you to become more familiar with Webots, increase your skills as a roboticist and will - ultimately - help you to develop a more advanced robot for the final challenge, increasing your chances of winning!
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/Getting-Started">Getting Started &#8594;</a>
+  <a href="Getting-Started">Getting Started &#8594;</a>
 </p>
