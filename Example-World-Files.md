@@ -68,6 +68,6 @@ If you need help, or if there is anything that isn't clear, then please join us 
 The next page provides some guidance on what you need to submit by the end of week 3 and how to do it properly.
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/Creating-a-Robot">&#8592; Creating a Robot</a> |
-  <a href="https://github.com/tom-howard/fyger/wiki/Submission-Guidelines">Submission Guidelines &#8594;</a>
+  <a href="Creating-a-Robot">&#8592; Creating a Robot</a> |
+  <a href="Submission-Guidelines">Submission Guidelines &#8594;</a>
 </p>
