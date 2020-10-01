@@ -55,6 +55,6 @@ These folders contain all the extra resources that we have put together to help 
 You should now have access to the Webots software, and have become familiar with how to use it from working through some of the on-line tutorials.  You should also now have the Fyger Project Directory downloaded too, so you're ready to move on to the next steps.
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki#Welcome">&#8592; Welcome</a> |
-  <a href="https://github.com/tom-howard/fyger/wiki/Pre-Lab-Exercises">Pre-Lab Exercises &#8594;</a>
+  <a href="Home#Welcome">&#8592; Welcome</a> |
+  <a href="Pre-Lab-Exercises">Pre-Lab Exercises &#8594;</a>
 </p>
