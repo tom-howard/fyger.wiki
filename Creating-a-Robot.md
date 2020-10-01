@@ -131,6 +131,6 @@ All the robot templates that have been presented above have _"idler wheels"_ or 
 Finally, when designing your robot remember to consider the [Competition Rules](The-FYGER-Challenge#overview) so as to ensure that you are not disqualified! 
 
 <p align="center">
-  <a href="https://github.com/tom-howard/fyger/wiki/The-FYGER-Challenge">&#8592; The FYGER Challenge (The Labs)</a> |
-  <a href="https://github.com/tom-howard/fyger/wiki/Example-World-Files">Example World Files &#8594;</a>
+  <a href="The-FYGER-Challenge">&#8592; The FYGER Challenge (The Labs)</a> |
+  <a href="Example-World-Files">Example World Files &#8594;</a>
 </p>
