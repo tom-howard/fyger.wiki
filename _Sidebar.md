@@ -9,3 +9,4 @@
 ***
 * [Accessing Webots Remotely](Remote-Access)
 * [Some Webots Tips](Some-Webots-Tips)
+* [Creating a PROTO of your Robot](Creating-a-PROTO)
