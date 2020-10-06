@@ -21,16 +21,18 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
 1. We have created a template `.proto` for you to use when creating your own robot definition files, which you can view [here](https://github.com/tom-howard/fyger/blob/master/protos/RobotTemplate.proto).  Copy the contents of this template into the `.proto` file that you created above.
 1. Then, go to the `robot1.wbt` file, which should still be open in your text editor, and scroll down until you see a line starting `Robot {...`.  Copy the contents of this Robot field (the bits contained within, but not including, the `Robot {` and final `}`) into the `robot1.proto` file within the `Robot {` and `}` text which should already be present.
 1. The contents of the `robot1.proto` file should then look like this:
-		PROTO RobotTemplate [
-		  field SFVec3f translation 0 0 0
-		  field SFRotation rotation 0 1 0 0
-		  field SFString controller ""
-		]
-		{
-		  Robot {
-			# all the robot fields
-		  }
-		}
+
+        PROTO RobotTemplate [
+          field SFVec3f translation 0 0 0
+          field SFRotation rotation 0 1 0 0
+          field SFString controller ""
+        ]
+        {
+          Robot {
+            # all the robot fields
+          }
+        }
+
 1. Change the `protoName` from `RobotTemplate` to match the file name of the PROTO (so, `robot1` in this case). 
 <a name="param_linking_howto" />
 1. Next, you need to link the parameters in the `protoFields` section to those in the robot definition section (the `protoBody`):  
