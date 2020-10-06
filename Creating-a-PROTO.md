@@ -38,7 +38,9 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
 1. Next, you need to link the parameters in the `protoFields` section to those in the robot definition section (the `protoBody`):  
 	1. The first line of the `robot1.proto` file, underneath the `Robot {` line and before the first `children [` line, should start with `translation`.  If there isn't a `translation` node line in this section create one by adding a new line containing just the text "translation".
 	1. In order to link the `translation` parameter in the `protoFields` section to the `translation` parameter in the `protoBody` we will need to use an `IS` statement.  The first `translation` line in the `protoBody` needs to be changed to:
+
             translation IS translation
+
 	1. Do the same with a `rotation` parameter, which should be below `translation` but, again, if a `rotation` field doesn't already exist then create a new line here (below `translation` and before the first `children [` line):
 			rotation IS rotation
 	1. Finally, scroll all the way down in the `robot1.proto` file to a line which should read `controller "basic_obstacle_avoidance"`.  Copy the content within (but excluding) the quotation marks, scroll back up to the top of the file, and paste the text within the quotation marks on the line in the `protoFields` section that should currently look like: `field SFString controller ""`.
