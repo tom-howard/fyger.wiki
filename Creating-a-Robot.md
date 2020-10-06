@@ -67,7 +67,7 @@ Specifications:
 
 ### Creating your own robot from scratch
 
-As mentioned above, you are also welcome to create your own robot from scratch.  If this is the case then we would definitely recommend that you have a look at [Tutorial 6](https://cyberbotics.com/doc/guide/tutorial-6-4-wheels-robot?tab-language=python) on the Webots website for the basics on how this is done.  You should also consider the information in the section as well as the [Competition Rules, Scoring and Design Considerations](The-FYGER-Challenge#overview) when designing your robot for the competition. 
+As mentioned above, you are also welcome to create your own robot from scratch.  If this is the case then we would definitely recommend that you have a look at [Tutorial 6](https://cyberbotics.com/doc/guide/tutorial-6-4-wheels-robot?tab-language=python) on the Webots website for the basics on how this is done.  You should also consider the information in the following sections on this page, as well as the [Competition Rules, Scoring and Design Considerations](The-FYGER-Challenge#overview) when designing your robot for the competition. 
 
 <a name="robot_dev" />
 
@@ -114,7 +114,9 @@ See [here](https://www.cyberbotics.com/doc/reference/compass) for further detail
 
 Whether you are creating your robot entirely from scratch **or** modifying one of the templates that we have provided, there are a few things that you should consider.
 
-Firstly, remember to make sure that your robots body is either red green or blue, otherwise you will instantly rule yourself out of obtaining the "Parking" points as mentioned [here](The-FYGER-Challenge#Scoring)!
+Firstly, running through [Tutorial 6: 4-Wheeled Robots](https://cyberbotics.com/doc/guide/tutorial-6-4-wheels-robot?tab-language=python) on the Webots website is a really good way to get to grips with developing robots in Webots, so we'd recommend that you have a look at this.  
+
+If you are designing a new robot, remember to make sure that its body is either red green or blue, otherwise you will instantly rule yourself out of obtaining the "Parking" points as mentioned [here](The-FYGER-Challenge#Scoring)!
 
 There are many ways that you could improve on the robots and controller that have been provided as templates here.  As discussed above, you might want to consider enabling the on-board compass and working out how to use the data from this device to your advantage.  You might also want to think about how you might be able to obtain the "Parking" points, perhaps by using data from the camera or by adding other devices to the robot to detect the coloured stop zones behind the finish line.  There is no limit to the number of sensors you can use on your robot, so feel free to get creative with distance sensors and other devices as you please!  There is a lot of information available in the [Webots Reference Manual](https://cyberbotics.com/doc/reference/index) to explain how the various sensors and devices within Webots work.  A few pages which may be helpful are as follows:
 * [Cameras](https://cyberbotics.com/doc/reference/camera)
