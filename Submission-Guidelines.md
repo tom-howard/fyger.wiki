@@ -49,7 +49,7 @@ We've put together a guide on how to create a PROTO of your robot, which you can
 
 #### 1. File Naming Convention
 
-Your robot and controller files should be named to match the number of your tutor group, and should be of the format `groupX_robot.proto` and `groupX_controller.py`, replacing `X` with your group number.  For example, if you are in Tutor Group 5 then you should name your robot PROTO file: `group5_robot.proto`, and your Python controller file: `group5_controller.py`.  If you're not sure what number your tutor group is, then you can find out [here(TODO)](). 
+Your robot and controller files should be named to match the number of your tutor group, and should be of the format `groupX_robot.proto` and `groupX_controller.py`, replacing `X` with your group number.  For example, if you are in Tutor Group 5 then you should name your robot PROTO file: `group5_robot.proto`, and your Python controller file: `group5_controller.py`.  If you're not sure what number your tutor group is, then you can find out [here](https://vle.shef.ac.uk/bbcswebdav/xid-30443147_1). 
 
 <a name="proto_fields" />
 
