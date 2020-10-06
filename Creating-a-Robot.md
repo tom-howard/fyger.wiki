@@ -83,7 +83,7 @@ The template robots that have been provided to you have all been defined within 
 1. Locate the very bottom line in this file (there should be nothing on this line at all and a single `}` on the line above it.  If not, then create a new line yourself).
 1. Paste the robot definition (the 250-odd lines that you just copied starting with `Robot {` and ending with `}`) into the bottom of the target world file and save it.
 1. Open up the world file in Webots and you should be now presented with the arena **and** your robot located in the centre of it.  You can then use the robot translation fields to position your robot wherever you want to.
-1. Start developing!
+1. Start developing! (It might be worth running through [this tutorial](https://cyberbotics.com/doc/guide/tutorial-6-4-wheels-robot?tab-language=python) to get to grips with the basics of developing robots in Webots)
  
 <a name="controller" />
 
