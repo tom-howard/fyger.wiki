@@ -59,13 +59,9 @@ The [next page](Creating-a-Robot) will give you some guidance on how to stat dev
 
 ## Planning and Working as a Team
 
-This lab will be performed remotely, and so part of the challenge here will be to work out how best to work together amongst your tutor groups.  As a starting point, we have created an individual online area for each tutor group on Blackboard, which you should all be able to access via the EEE126 course page under The Labs > FYGER > Group Workspaces (or click [here](https://vle.shef.ac.uk/webapps/blackboard/content/listContentEditable.jsp?content_id=_4769585_1&course_id=_90606_1))*.  This provides you with an online environment which is shared only amongst you and the other members of your tutor group, and gives you access to a shared discussion board and a place to exchange files and communicate with one another via email.  In addition to this, you can also create Blackboard Collaborate sessions (virtual classroom/meeting spaces) allowing you to meet virtually amongst your groups, video chat, screen share and work on the FYGER challenge together.   
+This lab will be performed remotely, and so part of the challenge here will be to work out how best to work together amongst your tutor groups.  As a starting point, you could use your Personal Tutorial Rooms to get together in your groups via a Blackboard Collaborate session to talk with your group members, screen share and work on the FYGER challenge together.  You can access these on Blackboard by navigating as follows: Blackboard > Organisations > EEE - EEE L1 - UG 1st Year Students > Personal Tutoring > Personal Tutorial Rooms.
 
-> _*Don't see your group workspace on the link above?_  Fill in [this google form](https://forms.gle/9NqNJUyQb1Po8g5h7) and we'll get it sorted for you (University sign-in required).
-
-These spaces have been set up to help you communicate and work together throughout these lab sessions, but you are of course free to use whatever other meeting/collaboration tools that you want to!  At the very least, you can use this space to make initial contact with the rest of your team, exchange contact details (if you haven't already) and decide how you'd all prefer to communicate moving forward.  It's up to you!
-
-If you can't see your group space on Blackboard, or have been put with the wrong team then please let the lab leader know as soon as you can! 
+You are of course free to use whatever other meeting/collaboration tools that you want to!  At the very least, you can use these spaces to make initial contact with the rest of your team, exchange contact details (if you haven't already) and decide how you'd all prefer to communicate moving forward.  It's up to you!
 
 <a name="test_plan" />
 
