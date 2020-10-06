@@ -84,7 +84,9 @@ In addition to the above, you must make sure that these `protoFields` are linked
 
 #### 4. Checking File References in your PROTO
 
-The `protoName` in your robot `.proto` file needs to match the file name of the PROTO itself, otherwise it will fail to load in Webots.  You also need to make sure that controller file is correctly defined in your `.proto` too.  So again, if you were in Tutor Group 5 for instance, your robot PROTO and controller files would be named `group5_robot.proto` and `group5_controller.py` respectively.  As such, these files must also be referenced correctly in your robot PROTO: 
+The `protoName` needs to match the name of the `.proto` file itself, otherwise it will fail to load in Webots and cause an error.  You also need to make sure that the _controller file_ is correctly defined in your `.proto` too.
+
+So again, if you were in Tutor Group 5 for instance, your robot PROTO and controller files would be named `group5_robot.proto` and `group5_controller.py` respectively.  These files must also then be referenced correctly in your robot PROTO as shown below: 
 
     PROTO group5_robot [
       field SFVec3f translation x y z
@@ -101,7 +103,7 @@ The `protoName` in your robot `.proto` file needs to match the file name of the 
 
 #### 5. Setting your Robot's Vertical Position
 
-Not all robots are created equal!  The robot's height and the position of its wheels will dictate what its y axis position will need to be in order for it to rest on the floor of the arena.  You therefore need to set the `y` component of your robots `translation` field correctly so that it doesn't float off the ground or sink into the floor!  You should define this in the `.proto` file so that, by default, whenever it is placed into a Webots world its vertical position will be always be set correctly. 
+Not all robots are created equal!  The robot's height and the position of its wheels will dictate what its y axis position will need to be in order for it to rest on the floor of the arena.  You therefore need to set the `y` component of your robot's `translation` field correctly so that it doesn't float off the ground or sink into the floor!  You should define this in the `.proto` file so that, by default, whenever it is placed into a Webots world its vertical position will be always be set correctly. 
 
 ![y axis position at three settings - too high, too low and just right](figures/robot_y_pos.png)
 
