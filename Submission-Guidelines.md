@@ -1,12 +1,12 @@
 ## Contents
 1. <a href="#whatwherewhen">What, When and Where to Submit</a>
 1. <a href="#proto_guide">Further Guidance on Creating a `PROTO`</a>
-1. <a href="#ootbs">Defining Your Robot `PROTO` and Controller Files Correctly</a>
-	1. <a href="#fname">File Naming Convention</a>
-  1. <a href="#proto_fields">The `protoFields` that your Robot Must Have</a>
-  1. <a href="#param_linking">Ensuring `protoField` and `protoBody` Parameters are Linked</a>
-	1. <a href="#frefs">Checking File References in your `PROTO`</a>
-	1. <a href="#ypos">Setting your robot's Vertical Position</a>
+1. <a href="#ootbs">Defining Your Robot PROTO and Controller Files Correctly</a>
+    1. <a href="#fname">File Naming Convention</a>
+    1. <a href="#proto_fields">The `protoFields` that your Robot Must Have</a>
+    1. <a href="#param_linking">Ensuring `protoField` and `protoBody` Parameters are Linked</a>
+    1. <a href="#frefs">Checking File References in your PROTO</a>
+    1. <a href="#ypos">Setting your Robot's Vertical Position</a>
 
 <a name="whatwherewhen" />
 
@@ -28,20 +28,20 @@ You need to make sure that the `.proto` and `.py` files that you submit for this
 
 <a name="proto_guide" />
 
-## Further Guidance on Creating a `PROTO` of your Robot
+## Further Guidance on Creating a PROTO of your Robot
 
 We've put together a guide on how to create a PROTO of your robot, which you can [read here](Creating-a-PROTO).  It is recommended that you read this first, before reviewing the guidelines for defining your robot and controller files correctly in the following section.
 
 <a name="ootbs" />
 
-## Defining Your Robot `PROTO` and Controller Files Correctly
+## Defining Your Robot PROTO and Controller Files Correctly
 
 | # | Criteria | Points | Further Info |
 | :---: | :--- | :---: | :--- |
 | 1 | Correct file naming convention. | 1 | See [here](#fname) |
 | 2 | Correct `protoFields` defined for the robot. | 1 | See [here](#proto_fields) |
 | 3 | Correct linking of `protoField` to `protoBody` parameters. | 1 | See [here](#param_linking) |
-| 4 | Correct references to the `.proto` and `.py` file names in the `.proto` file itself. | 1 | See [here](#frefs) |
+| 4 | Correct references to the `.proto` and `.py` file names in the PROTO file itself. | 1 | See [here](#frefs) |
 | 5 | Correct vertical positioning of the robot | 1 | See [here](#ypos) |
 |  | **Total** | **5** |  |
 
@@ -82,7 +82,7 @@ In addition to the above, you must make sure that these `protoFields` are linked
   
 <a name="frefs" />
 
-#### 4. Checking File References in your `PROTO`
+#### 4. Checking File References in your PROTO
 
 The `protoName` in your robot `.proto` file needs to match the file name of the PROTO itself, otherwise it will fail to load in Webots.  You also need to make sure that controller file is correctly defined in your `.proto` too.  So again, if you were in Tutor Group 5 for instance, your robot PROTO and controller files would be named `group5_robot.proto` and `group5_controller.py` respectively.  As such, these files must also be referenced correctly in your robot PROTO: 
 
@@ -99,7 +99,7 @@ The `protoName` in your robot `.proto` file needs to match the file name of the 
 
 <a name="ypos" />
 
-#### 5. Setting your robot's Vertical Position
+#### 5. Setting your Robot's Vertical Position
 
 Not all robots are created equal!  The robot's height and the position of its wheels will dictate what its y axis position will need to be in order for it to rest on the floor of the arena.  You therefore need to set the `y` component of your robots `translation` field correctly so that it doesn't float off the ground or sink into the floor!  You should define this in the `.proto` file so that, by default, whenever it is placed into a Webots world its vertical position will be always be set correctly. 
 
