@@ -59,7 +59,7 @@ The [next page](Creating-a-Robot) will give you some guidance on how to stat dev
 
 ## Planning and Working as a Team
 
-This lab will be performed remotely, and so part of the challenge here will be to work out how best to work together amongst your tutor groups.  As a starting point, you could use your Personal Tutorial Rooms to get together in your groups via a Blackboard Collaborate session to talk with your group members, screen share and work on the FYGER challenge together.  You can access these on Blackboard by navigating as follows: Blackboard > Organisations > EEE - EEE L1 - UG 1st Year Students > Personal Tutoring > Personal Tutorial Rooms.
+This lab will be performed remotely, and so part of the challenge here will be to work out how best to work together amongst your tutor groups.  As a starting point, you could use your virtual _"Personal Tutorial Rooms"_ on Blackboard to get together in your groups via a Blackboard Collaborate Session to talk with your group members, screen share and work on the FYGER challenge together.  You can access these on Blackboard by navigating as follows: Blackboard > Organisations > EEE - EEE L1 - UG 1st Year Students > Personal Tutoring > Personal Tutorial Rooms.
 
 You are of course free to use whatever other meeting/collaboration tools that you want to!  At the very least, you can use these spaces to make initial contact with the rest of your team, exchange contact details (if you haven't already) and decide how you'd all prefer to communicate moving forward.  It's up to you!
 
