@@ -8,8 +8,7 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
 
 1. Open the `\fyger\worlds\robot1.wbt` file in a text editor such as notepad (on Windows). 
 1. Also, **create a new empty text file** and save this in the `\fyger\protos\` folder with the filename `robot1.proto`.  This new file will contain the definition of your robot, and it must be located in the `\fyger\protos\` folder in order for Webots to be able to find it.
-1. Any PROTO file should have the following core structure:  
-		
+1. Any PROTO file should have the following core structure:
         PROTO protoName [
           protoFields
         ]
