@@ -10,12 +10,12 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
 1. Also, **create a new empty text file** and save this in the `\fyger\protos\` folder with the filename `robot1.proto`.  This new file will contain the definition of your robot, and it must be located in the `\fyger\protos\` folder in order for Webots to be able to find it.
 1. Any PROTO file should have the following core structure:  
 		
-      PROTO protoName [
-        protoFields
-      ]
-      {
-        protoBody
-      }
+        PROTO protoName [
+          protoFields
+        ]
+        {
+          protoBody
+        }
 
 The `protoName` must be the name of the PROTO file itself (so, `robot1` in this case).  `protoFields` define the parameters of the robot that will be modifiable in the scene tree in Webots.  The `protoBody` is the full definition of the robot, which won't be visible (or modifiable) in the Webots scene tree when you insert the PROTO into a world.
 1. We have created a template `.proto` for you to use when creating your own robot definition files, which you can view [here](https://github.com/tom-howard/fyger/blob/master/protos/RobotTemplate.proto).  Copy the contents of this template into the `.proto` file that you created above.
