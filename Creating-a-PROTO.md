@@ -68,7 +68,7 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
           }
         }
         
-  You can view the full file [here](https://github.com/tom-howard/fyger/blob/master/protos/robot1.proto). 
+    You can view the full file [here](https://github.com/tom-howard/fyger/blob/master/protos/robot1.proto). 
 1. **Save the file!**
 1. This new PROTO should now be available to insert into any world in the `\fyger\` project:
 	1. **In Webots**, open up any of the `.wbt` files located in the `\fyger\worlds\` folder.
