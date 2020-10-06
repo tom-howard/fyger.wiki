@@ -24,7 +24,7 @@ The submissions will be judged in the week following this deadline, where your r
 
 Your group will be judged based on the scoring criteria outlined on [The Challenge Overview](The-FYGER-Challenge#scoring) page. We'll let you know how your group's robot got on by publishing a league table on Blackboard after all the submissions have been assessed.  We'll also provide each group with a video of your robot completing the challenge so that you can see it in action!
 
-You need to make sure that the `.proto` and `.py` files that you submit for this conform to a certain number of guidelines, which are outlined in the following section.  If you do this, then you will also be awarded maximum points for an "out-of-the-box" submission!
+You need to make sure that the `.proto` and `.py` files that you submit for this conform to a certain number of guidelines, which are outlined below.  If you do this then you will also be awarded maximum points for an "out-of-the-box" submission!
 
 <a name="proto_guide" />
 
