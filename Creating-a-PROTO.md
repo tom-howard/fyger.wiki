@@ -41,11 +41,15 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
 
             translation IS translation
 
-	1. Do the same with a `rotation` parameter, which should be below `translation` but, again, if a `rotation` field doesn't already exist then create a new line here (below `translation` and before the first `children [` line):
-			rotation IS rotation
-	1. Finally, scroll all the way down in the `robot1.proto` file to a line which should read `controller "basic_obstacle_avoidance"`.  Copy the content within (but excluding) the quotation marks, scroll back up to the top of the file, and paste the text within the quotation marks on the line in the `protoFields` section that should currently look like: `field SFString controller ""`.
+	1. Do the same with a `rotation` parameter, which should be below the `translation` line.  Again though, if a `rotation` field doesn't already exist then create a new line here (below `translation` and before the first `children [` line):
+
+            rotation IS rotation
+
+	1. Finally, scroll all the way down in the `robot1.proto` file to a line which should read `controller "basic_obstacle_avoidance"`.  Copy the content within (but excluding) the quotation marks, scroll back up to the top of the file and paste the text within the quotation marks on the line in the `protoFields` section that should currently look like: `field SFString controller ""`.
 	1. Scroll back down to the `controller "basic_obstacle_avoidance"` line at the bottom of the file and change this to:
-			controller IS controller  
+
+            controller IS controller
+
 1. The `robot1.proto` file should now look something like this:
 
         PROTO robot1 [
