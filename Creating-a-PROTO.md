@@ -34,7 +34,7 @@ We will use the `robot1.wbt` world file containing the definition of the Robot 1
         }
 
 1. Change the `protoName` from `RobotTemplate` to match the file name of the PROTO (so, `robot1` in this case). 
-<a name="param_linking_howto" />
+    <a name="param_linking_howto" />
 1. Next, you need to link the parameters in the `protoFields` section to those in the robot definition section (the `protoBody`):  
 	1. The first line of the `robot1.proto` file, underneath the `Robot {` line and before the first `children [` line, should start with `translation`.  If there isn't a `translation` node line in this section create one by adding a new line containing just the text "translation".
 	1. In order to link the `translation` parameter in the `protoFields` section to the `translation` parameter in the `protoBody` we will need to use an `IS` statement.  The first `translation` line in the `protoBody` needs to be changed to:
