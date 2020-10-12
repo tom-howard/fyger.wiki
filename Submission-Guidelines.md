@@ -1,7 +1,7 @@
 ## Contents
 1. <a href="#whatwherewhen">What, When and Where to Submit</a>
 1. <a href="#proto_guide">Further Guidance on Creating a `PROTO`</a>
-1. <a href="#ootbs">Defining Your Robot PROTO and Controller Files Correctly</a>
+1. <a href="#ootbs">Achieving an "Out-of-the-Box" Submission</a>
     1. <a href="#fname">File Naming Convention</a>
     1. <a href="#proto_fields">The `protoFields` that your Robot Must Have</a>
     1. <a href="#param_linking">Ensuring `protoField` and `protoBody` Parameters are Linked</a>
@@ -34,7 +34,7 @@ We've put together a guide on how to create a PROTO of your robot, which you can
 
 <a name="ootbs" />
 
-## Defining Your Robot PROTO and Controller Files Correctly
+## Achieving an "Out-of-the-Box" Submission
 
 | # | Criteria | Points | Further Info |
 | :---: | :--- | :---: | :--- |
