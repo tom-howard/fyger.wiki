@@ -9,7 +9,7 @@ Webots is installed on some (but not all) University computers, and these are av
 A virtual room of University Computers have been made available specifically for the FYGER lab sessions.  Follow the steps below during the [scheduled lab times](Home#the_labs) to access one of these computers.
 
 * You should see from the event in [myTimetable](https://cmisgonext.sheffield.ac.uk/Web/Timetable) that "Remote Desktop PC Room 1" has been allocated to us for each of the FYGER lab sessions.
-* Click [here](https://www.sheffield.ac.uk/findapc/rdp/room/30/pcs) to access this virtual computer room.
+* Click on the link in the myTimetable event, or click [here](https://www.sheffield.ac.uk/findapc/cmis/rdp1) to access this virtual computer room.
 * You should see a long list of PCs.  Any that have a blue "Connect" button next to them are available to use.
 * Click on the Connect button next to an available machine.  This will download a `.rdp` file to your computer.
 * Once downloaded, double click on the `.rdp` file and log in to the PC using your university account credentials.  Look out for an MFA notification on your smartphone or tablet. 
@@ -21,7 +21,7 @@ A virtual room of University Computers have been made available specifically for
 ## Accessing a Computer Outside of the Lab Sessions
 
 The University Computers are also available for remote access outside of scheduled teaching sessions.  These will generally be reserved for face-to-face classes during the day, but should be available to access outside of the teaching timetable (i.e. weekdays between 6pm and 9am and all day during the weekends). To access these machines then follow the steps below:  
-* On the [Find a PC](https://www.sheffield.ac.uk/findapc/now) webpage, locate [Virtual Classroom 1](https://www.sheffield.ac.uk/findapc/rdp/room/30/pcs).  
+* On the [Find a PC](https://www.sheffield.ac.uk/findapc/now) webpage, locate [Virtual Classroom 1](https://www.sheffield.ac.uk/findapc/cmis/rdp1).  
 
 >**Note:** _Only the computers in this room have been configured to run Webots, so make sure you use this one.  The software should already be installed._
 * Select any available PC (with the blue "Connect" button next to it).
