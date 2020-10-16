@@ -12,9 +12,7 @@ While you will be working on the FYGER challenge in your tutor groups, we recomm
 
 ## Installing Webots
 
-Ideally you should each install Webots on your own personal computers so that you have a dedicated space to use the software and contribute to the group work.  We understand however that some of you may not have your own personal machines or a machine that is capable of running the software.  If this is the case then there are options for [accessing Webots via a University of Sheffield computer](Remote-Access) instead*.
-
-> ***Note:** _We're currently still awaiting final details on the University Remote Desktop Service.  In the meantime, please try to run this on your own machines in the first instance or identify someone in your tutor group who can._
+Ideally you should each install Webots on your own personal computers so that you have a dedicated space to use the software and contribute to the group work.  We understand however that some of you may not have your own personal machines or a machine that is capable of running the software.  If this is the case then there are options for [accessing Webots via a University of Sheffield computer](Remote-Access) instead.
 
 Webots is free and open-source software and there are versions available for Windows, Mac and Linux operating systems.  It does require a machine with reasonable hardware however, including a decent amount of RAM, a good CPU and a capable graphics card.  A lot of new-ish computers should fulfill these requirements, however - if you do want to install this on your own machine - then you should check [here](https://cyberbotics.com/doc/guide/system-requirements) to make sure that you have the right system requirements. 
 
