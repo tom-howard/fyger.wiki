@@ -12,7 +12,7 @@ In this section we have put together a couple of _Pre-lab Exercises_ for you to 
 
 ## Exercise 1: Moving in a Square
 
-_This exercise has been adapted from the Square Path exercise on [robotbenchmark](https://robotbenchmark.net/)._
+_This exercise has been adapted from the Square Path exercise on [robotbenchmark.net](https://robotbenchmark.net/)._
 
 In this first exercise, the aim is to develop a controller that makes a robot **accurately** follow a 0.5x0.5m square path.
 
@@ -37,7 +37,7 @@ We can calculate how long each movement should take using some key information a
 
 ![key robot geometries for equation of motion calculations](figures/robot_geometries.png)
 
-_Have a look at the `square_path.py` script to find out exactly how this particular controller achieves this._
+_Have a look at the [`square_path.py`](https://github.com/tom-howard/fyger/blob/master/controllers/square_path/square_path.py) script to find out exactly how this particular controller achieves this._
 
 <a name="ex1_task" />
 
@@ -64,6 +64,8 @@ Use this information to help you develop a new robot controller to make the robo
 
 ## Exercise 2: Colour Detection
 
+_This exercise has been adapted from the [camera.wbt](https://cyberbotics.com/doc/guide/samples-devices#camera-wbt) sample application provided within Webots._
+
 In this next exercise, the aim is to improve the colour detection capabilities of a robot equipped with a camera, and use data from this camera to make decisions about where the robot should move within the arena.
 
 Again, within `\fyger\` there is a world file called `colour_detection`.  As before, open this file from within Webots using the `File > Open World...` menu option, navigating to the `...\fyger\worlds\` folder and locating the `colour_detection.wbt` file.
@@ -76,7 +78,7 @@ Here, the robot is located in the centre of a small square arena with a differen
 
 ### The Robot Controller
 
-This robot uses a basic controller called `colour_detection.py`.  The controller first makes the robot turn around on the spot.  Whilst doing this it analyses all the images that are obtained from the camera.  As soon as it detects one of the coloured corner zones in the image it stops turning and sends a message to the console to report which colour zone it has detected.  It then starts turning again and looks for the next colour.
+This robot uses a basic controller called [`colour_detection.py`](https://github.com/tom-howard/fyger/blob/master/controllers/colour_detection/colour_detection.py).  The controller first makes the robot turn around on the spot.  Whilst doing this it analyses all the images that are obtained from the camera.  As soon as it detects one of the coloured corner zones in the image it stops turning and sends a message to the console to report which colour zone it has detected.  It then starts turning again and looks for the next colour.
 
 **How it Works:**
 
