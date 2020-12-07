@@ -58,6 +58,8 @@ rightWheelEncoder.getValue()
 
 Use this information to help you develop a new robot controller to make the robot follow the square motion path more accurately.
 
+_This exercise was adapted from the Square Path exercise on [robotbenchmark](https://robotbenchmark.net/)_
+
 <a name="ex2" />
 
 ## Exercise 2: Colour Detection
