@@ -24,7 +24,7 @@ Within the Fyger Project Directory (`\fyger\`) there is a world file called `mov
 
 ### The Robot Controller
 
-The robot in this world uses a basic controller called `square_path.py`.  Right click on the robot and select `Edit Controller` to open the python script in the Webots Text Editor.  
+The robot in this world uses a basic controller called [`square_path.py`](https://github.com/tom-howard/fyger/blob/master/controllers/square_path/square_path.py).  Right click on the robot and select `Edit Controller` to open the python script in the Webots Text Editor.  
 
 **How it Works:**
 
@@ -116,7 +116,7 @@ blue = image[x][y][2]
 ```
 For a given pixel, the red green and blue values will range from 0-1 based on the intensity of that particular colour present in that pixel.  A pixel containing pure red, for instance, would have the values `[1, 0, 0]`.  A green pixel would have the values `[0, 1, 0]` and blue would be `[0, 0, 1]`.  "Purple" is a mix of both red and blue, each of maximum intensity, i.e.: `[1, 0, 1]`.
 
-_Have a look at the `colour_detection.py` script to find out exactly how this particular controller is performing colour detection._
+_Have a look at the [`colour_detection.py`](https://github.com/tom-howard/fyger/blob/master/controllers/colour_detection/colour_detection.py) script to find out exactly how this particular controller is performing colour detection._
 
 <a name="ex2_task" />
 
