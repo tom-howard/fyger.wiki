@@ -12,6 +12,8 @@ In this section we have put together a couple of _Pre-lab Exercises_ for you to 
 
 ## Exercise 1: Moving in a Square
 
+_This exercise has been adapted from the Square Path exercise on [robotbenchmark](https://robotbenchmark.net/)._
+
 In this first exercise, the aim is to develop a controller that makes a robot **accurately** follow a 0.5x0.5m square path.
 
 Within the Fyger Project Directory (`\fyger\`) there is a world file called `moving_in_a_square`.  From within Webots, open this world file by selecting the `File > Open World...` menu option, then navigate to the `...\fyger\worlds\` folder where you should see the `moving_in_a_square.wbt` file.
@@ -57,8 +59,6 @@ rightWheelEncoder.getValue()
 ```
 
 Use this information to help you develop a new robot controller to make the robot follow the square motion path more accurately.
-
-_This exercise was adapted from the Square Path exercise on [robotbenchmark](https://robotbenchmark.net/)_
 
 <a name="ex2" />
 
